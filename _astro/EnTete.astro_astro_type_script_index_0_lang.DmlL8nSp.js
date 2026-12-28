@@ -1,0 +1,1 @@
+var e=document.getElementById(`menu`);e?.addEventListener(`click`,t=>{t.target.closest(`a`)&&e.matches(`:popover-open`)&&e.hidePopover()});
